@@ -16,8 +16,10 @@ Description:
 
 Menus:
 
-    Right-click selected items on the Desktop --> Edit... --> Remove Audio Gaps
-    Right-click selected items in the Media Panel --> Edit... --> Remove Audio Gaps
+    Right-click selected items on the Desktop > Edit... >
+        Remove Audio Gaps
+    Right-click selected items in the Media Panel > Edit... >
+        Remove Audio Gaps
 
 To Install:
 
